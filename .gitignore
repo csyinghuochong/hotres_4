@@ -13,3 +13,4 @@ project_sharesdk/Assets/Plugins/iOS/ShareSDK/Editor/SDK/ShareSDK/Support/Platfor
 project_sharesdk/Assets/Plugins/iOS/ShareSDK/Editor/SDK/ShareSDK/Support/PlatformSDK/FacebookSDK/FBSDKLoginKit.xcframework/ios-arm64/FBSDKLoginKit.framework/Modules/FBSDKLoginKit.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
 project_sharesdk/Assets/Plugins/iOS/ShareSDK/Editor/SDK/ShareSDK/Support/PlatformSDK/FacebookSDK/FBSDKShareKit.xcframework/ios-arm64/FBSDKShareKit.framework/Modules/FBSDKShareKit.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
 project_sharesdk/Assets/Plugins/iOS/ShareSDK/Editor/
+git_pull.bat
