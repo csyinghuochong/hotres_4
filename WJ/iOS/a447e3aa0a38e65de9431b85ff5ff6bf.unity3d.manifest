@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 274952706
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 621b9436596392fc8788fe94e0b2ed2e
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2612ac43db082a73502ee80f2eceb73f
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 621b9436596392fc8788fe94e0b2ed2e
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/MonsterSet/StylizedWildAnimalsPack/Textures/T_Bear_Normal.png
+Dependencies: []

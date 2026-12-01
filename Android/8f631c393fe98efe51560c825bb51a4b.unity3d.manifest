@@ -1,0 +1,17 @@
+ManifestFileVersion: 0
+CRC: 3871816034
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 65c63ac85c8a704f51e48d6a1ef145fc
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: ff414f606ea1972259b080d7bcf51689
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/MonsterModel2/tex/104030_zhs_npc_d_51201.png
+Dependencies: []

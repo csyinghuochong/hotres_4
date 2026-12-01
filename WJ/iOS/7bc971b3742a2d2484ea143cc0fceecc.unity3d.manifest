@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 1476142917
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 0867afc702f4c829a6dcb140d9c062de
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 0867afc702f4c829a6dcb140d9c062de
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Recast/30005.bytes
+Dependencies: []

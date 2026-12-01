@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 705729750
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 068d0aa70b00b142e701345fd4e8acfa
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 068d0aa70b00b142e701345fd4e8acfa
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Config/DropConfigCategory.bytes
+Dependencies: []

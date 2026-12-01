@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 2664983259
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b4d1cfb8ae2da8b59cca83cb0ff85eee
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: bbfaa0f72a86ec3f92b1fc3129632085
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/MonsterModel/Animator/72004012.controller
+Dependencies:
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/4c9df2c24d4698464809d64dd8a0eb2b.unity3d

@@ -1,0 +1,18 @@
+ManifestFileVersion: 0
+CRC: 472213353
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 3c4803c127cfa5fbc544a7da80e5e105
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: ff414f606ea1972259b080d7bcf51689
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/MonsterModel2/tex/effect_wenli_178_img
+  1_1_256.png
+Dependencies: []

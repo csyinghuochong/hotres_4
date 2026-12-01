@@ -1,0 +1,69 @@
+ManifestFileVersion: 0
+CRC: 3673752790
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: bd3c1f1b1a0dff4dab056e5ef0b4fa41
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 3b37374383d0d326b9a407ca54d8ca83
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 502d8cafd6a5a0447ab1db9a24cdcb10, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Unity.Mono
+  ClassName: ReferenceCollectorData
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.AnimationTriggers
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Button/ButtonClickedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ColorBlock
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.FontData
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Navigation
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.SpriteState
+Assets:
+- Assets/Bundles/UI/CellDungeon/UICellDungeonItem.prefab
+Dependencies:
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/1adbb709d1f8f36d661536024f0fd133.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/3b354936a9ac617920cea1145f77f1b7.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/56904bc491c007c8d92c8f2c5a7f5961.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/5becca8f232758648eaf149c35173c0a.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/6c51b38a1ebb51aee914d6eec7d0756e.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/6d40dff56a73ff4cc8b9855e5da47c06.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/72e5d833adacb1453cc05b9e981090c4.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/777a6c044ae7425ab280947d212ddde8.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/966a3a059a817dea2feb66d0a92d5921.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/a412b6022fe4f5f40f818600dc07ca78.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/ccbfc70cbfe0c51b55e16ae39d6ee31a.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/f98dfb81a02059e18531b262bbc1fdcd.unity3d

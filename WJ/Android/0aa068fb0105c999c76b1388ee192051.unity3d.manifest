@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 1213813716
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b1c1c5bb2898a95d78b384931106eb52
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: b1c1c5bb2898a95d78b384931106eb52
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Config/MagickaSlotConfigCategory.bytes
+Dependencies: []

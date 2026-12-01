@@ -1,0 +1,41 @@
+ManifestFileVersion: 0
+CRC: 302099787
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: f490996934ea12f8a7d7603505b329ca
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 34d63fcbfa67ffc3a69836daaa313c45
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: f490996934ea12f8a7d7603505b329ca
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/MonsterModel2/model/104031_zhs_npc.fbx
+Dependencies:
+- /Users/tangzhen/project/gitwj_2022/Unity/../Release/DLCBeta/WJ/iOS/0eee5ec079fd7f6b161fd35d062be185.unity3d
+- /Users/tangzhen/project/gitwj_2022/Unity/../Release/DLCBeta/WJ/iOS/297c513e0132a6178252897576c17f4e.unity3d
+- /Users/tangzhen/project/gitwj_2022/Unity/../Release/DLCBeta/WJ/iOS/a2ecc975eb095a9742ac21e496ce2516.unity3d

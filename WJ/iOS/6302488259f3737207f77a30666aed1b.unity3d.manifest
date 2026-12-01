@@ -1,0 +1,48 @@
+ManifestFileVersion: 0
+CRC: 775377701
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 1bffacf31b8f938e0fbe13baa4d77ba6
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: bf7acd518da544108d5d653f9f8f5e41
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 1bffacf31b8f938e0fbe13baa4d77ba6
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Unit/Monster/90000101.prefab
+Dependencies:
+- /Users/tangzhen/project/gitwj_2022/Unity/../Release/DLCBeta/WJ/iOS/5c379eecfbda040472909c7d7fbbf218.unity3d
+- /Users/tangzhen/project/gitwj_2022/Unity/../Release/DLCBeta/WJ/iOS/76be392a7b8ef7078e8eb0eb8c6cc905.unity3d
+- /Users/tangzhen/project/gitwj_2022/Unity/../Release/DLCBeta/WJ/iOS/79e920543e40840741e7ffdd5d0fc5fb.unity3d
+- /Users/tangzhen/project/gitwj_2022/Unity/../Release/DLCBeta/WJ/iOS/881c464dd77e196ca58ee493ade69e68.unity3d
+- /Users/tangzhen/project/gitwj_2022/Unity/../Release/DLCBeta/WJ/iOS/94043c8deccc867086715e6c0c129439.unity3d
+- /Users/tangzhen/project/gitwj_2022/Unity/../Release/DLCBeta/WJ/iOS/d215792da86a1e3ea95b61840e049b7e.unity3d

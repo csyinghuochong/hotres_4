@@ -1,0 +1,19 @@
+ManifestFileVersion: 0
+CRC: 1797329674
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 568043274ad97568c8f9c2b377720e41
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 12da798fbf3a6c0c342cc56cb1a6efdf
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Jpg/10003.jpg
+Dependencies: []

@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 735095620
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 2855bec7e143ebce04f5bb7c0e8c309c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 9a2ca7bdbd1871f7131daf57de908e0c
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2855bec7e143ebce04f5bb7c0e8c309c
+HashAppended: 0
+ClassTypes:
+- Class: 83
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Audio/UI/GetTask.mp3
+Dependencies: []

@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 989553704
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a38645f23d9b41c9dc308715f04c59bb
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 23f18caaf2c491ae9db28b091670d088
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: a38645f23d9b41c9dc308715f04c59bb
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 1953259897
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/_TerrainAutoUpgrade/layer_3ec942c0ca31c357.terrainlayer
+Dependencies:
+- /Users/tangzhen/project/gitwj_2022/Unity/../Release/DLCBeta/WJ/iOS/11b3667a10fd8adf63706754e2a9e52b.unity3d

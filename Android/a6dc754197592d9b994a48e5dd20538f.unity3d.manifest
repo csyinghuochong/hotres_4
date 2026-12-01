@@ -1,0 +1,17 @@
+ManifestFileVersion: 0
+CRC: 3722882396
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 8ec83033496a5e9376a7ae538d504510
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: ff414f606ea1972259b080d7bcf51689
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/ARPG Effects/Textures/dot3.png
+Dependencies: []

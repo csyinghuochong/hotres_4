@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 2383334407
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 2046a7db9204b8c2404a46d09fa2b19f
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2046a7db9204b8c2404a46d09fa2b19f
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Config/PetConfigCategory.bytes
+Dependencies: []

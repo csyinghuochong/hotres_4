@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 1690092211
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: f19fab4e03e3443c387c0486f030fa73
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2d9da41d144468ef771ac0bfebf61c5d
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: f19fab4e03e3443c387c0486f030fa73
+HashAppended: 0
+ClassTypes:
+- Class: 84
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/RenderTexture/RoleRenderTexture3.renderTexture
+Dependencies: []

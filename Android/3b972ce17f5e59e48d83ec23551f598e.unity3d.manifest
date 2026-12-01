@@ -1,0 +1,38 @@
+ManifestFileVersion: 0
+CRC: 4062648449
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 97a586b61372a6bff941719732dbb719
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 3b50009207563df9637cd2976e17686b
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/MonsterModel2/model/104031_zhs_npc.fbx
+Dependencies:
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/0eee5ec079fd7f6b161fd35d062be185.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/297c513e0132a6178252897576c17f4e.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/a2ecc975eb095a9742ac21e496ce2516.unity3d

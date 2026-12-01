@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 1157276641
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 820322d5f2c439e705e1754d82891376
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2612ac43db082a73502ee80f2eceb73f
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 820322d5f2c439e705e1754d82891376
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/ARPG Effects/Textures/questmarker_yellow.png
+Dependencies: []

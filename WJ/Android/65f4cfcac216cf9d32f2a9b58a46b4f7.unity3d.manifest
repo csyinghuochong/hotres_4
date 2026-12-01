@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 754935911
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 298d6d077d91ea2602e7c1e78567bb24
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 298d6d077d91ea2602e7c1e78567bb24
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Config/GlobalValueConfigCategory.bytes
+Dependencies: []

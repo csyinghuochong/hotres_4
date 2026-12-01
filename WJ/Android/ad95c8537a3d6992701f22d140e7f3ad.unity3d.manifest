@@ -1,0 +1,22 @@
+ManifestFileVersion: 0
+CRC: 1181652725
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 596f9469860764c46378f60d0b9d0073
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2d8df09e698f722ada1caa03d3413830
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 596f9469860764c46378f60d0b9d0073
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/UI/UIRes/Back/Back_10.jpg
+Dependencies: []

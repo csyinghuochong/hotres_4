@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 1607727123
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6fbd4b709d47af1a2c3194d60a1a37bf
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 6fbd4b709d47af1a2c3194d60a1a37bf
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Config/UnionConfigCategory.bytes
+Dependencies: []

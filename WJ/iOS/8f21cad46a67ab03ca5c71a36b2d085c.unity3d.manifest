@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 3781041966
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 0aea60ed22acd88cedce84089cd180fa
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 958b54fb77cc0a35b3bf79f07d0e96ea
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 0aea60ed22acd88cedce84089cd180fa
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect/EffectPackage/ArtData/B1/Effect/Animations/E3D-Skill-Direct-Front-Blue1.anim
+Dependencies: []

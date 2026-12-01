@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 833835979
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6602423d7075564fa63c07b60ea437d8
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 0a4b57b1a56d6b76d200651994ae0863
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 6602423d7075564fa63c07b60ea437d8
+HashAppended: 0
+ClassTypes:
+- Class: 850595691
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Scenes/40007Settings.lighting
+Dependencies: []

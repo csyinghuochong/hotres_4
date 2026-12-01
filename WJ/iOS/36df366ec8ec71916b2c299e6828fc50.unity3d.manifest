@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 2461162888
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 3086e2cd9548cf4ca5fb73fc2630c8cd
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 0a4b57b1a56d6b76d200651994ae0863
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 3086e2cd9548cf4ca5fb73fc2630c8cd
+HashAppended: 0
+ClassTypes:
+- Class: 850595691
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Scenes/50002Settings.lighting
+Dependencies: []

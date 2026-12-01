@@ -1,0 +1,38 @@
+ManifestFileVersion: 0
+CRC: 3709025863
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e10c4124abd1f118f1d3946e49ecf1d5
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 9df39041634ef16e17ea13cbd63cc7db
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Unit/Monster/70005004.prefab
+Dependencies:
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/5c379eecfbda040472909c7d7fbbf218.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/bdb64bd68605b67afbd0d0a09edeec6f.unity3d
+- G:/GitWeiJing2020/Unity/../Release/DLCBeta/Android/cb97a5b5455fe12f76e10c3fd9554e7f.unity3d

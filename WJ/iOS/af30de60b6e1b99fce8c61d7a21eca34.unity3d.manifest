@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 1050117302
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 7ea4154a74811862ffa7d02fac3e835a
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2612ac43db082a73502ee80f2eceb73f
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7ea4154a74811862ffa7d02fac3e835a
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/ARPG Effects/Textures/chestrays.png
+Dependencies: []

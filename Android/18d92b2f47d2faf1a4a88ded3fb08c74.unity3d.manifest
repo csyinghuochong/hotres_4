@@ -1,0 +1,34 @@
+ManifestFileVersion: 0
+CRC: 3027630297
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b7c0151c1b3d64161623e57facad71f6
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 12da798fbf3a6c0c342cc56cb1a6efdf
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_EN_5.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_648.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_98.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_6.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_488.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_298.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_EN_20.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_EN_10.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_EN_80.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_50.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_EN_1.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_EN_100.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_30.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_198.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_EN_50.png
+- Assets/Bundles/Icon/RechageIcon/UI_Image_Recharge_EN_30.png
+Dependencies: []

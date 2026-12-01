@@ -1,0 +1,22 @@
+ManifestFileVersion: 0
+CRC: 3723082422
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 8d0490b9f5628e9d989ea7b38ebb8160
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2d8df09e698f722ada1caa03d3413830
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8d0490b9f5628e9d989ea7b38ebb8160
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/UI/UIRes/Imgage/Img_245.Png
+Dependencies: []

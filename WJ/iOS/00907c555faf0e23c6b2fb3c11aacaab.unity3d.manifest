@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 385701983
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 7eb91bc1429c576dc924a0021c109946
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2612ac43db082a73502ee80f2eceb73f
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7eb91bc1429c576dc924a0021c109946
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/MonsterSet/StylizedWildAnimalsPack/Textures/T_bear_Diffuse_white2.jpg
+Dependencies: []

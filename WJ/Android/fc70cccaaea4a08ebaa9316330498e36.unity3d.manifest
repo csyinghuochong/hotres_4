@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 1656686594
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9d0e40c8785807d65d2739acdab57a69
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2612ac43db082a73502ee80f2eceb73f
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 9d0e40c8785807d65d2739acdab57a69
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/MaoXianDao2/Textures/Rock_Snow_1.jpg
+Dependencies: []
